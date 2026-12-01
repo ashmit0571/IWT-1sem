@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        div + p{
+            background-color: red;
+        }
+
+
+
+        #box{
+            background-color: blue;
+            display: flex ;
+            height: 150px;
+            width: 45vw;
+            /* transform: rotate(45deg); */
+            
+        }
+
+        button{
+            background-color: blue;
+            transition: background-color 0.5s;
+        }
+
+        button:hover{
+            background-color: red;
+
+        }
+
+    </style>
+</head>
+<body>
+    
+    <button> Big <br>Button with text </button>
+
+    <div>
+        <p> Paragraph 1 </p>
+        <span> Span 1 </span>
+        <p> Paragraph 2 </p>
+    </div>
+    <p> Paragraph 3</p>
+
+    <div id="box"> 
+        This is a div box
+    </div>
+
+</body>
+</html>
